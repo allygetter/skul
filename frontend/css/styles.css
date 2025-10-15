@@ -1,0 +1,201 @@
+/* ================================
+   BENURU GROUP OF SCHOOLS STYLES
+   ================================ */
+
+/* --- ROOT VARIABLES --- */
+:root {
+  --primary-color: #006400;    /* Deep green for brand identity */
+  --secondary-color: #ffd700;  /* Golden accent */
+  --text-color: #222;
+  --bg-light: #f9f9f9;
+  --container-width: 1100px;
+}
+
+/* --- GLOBAL RESETS --- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+  color: var(--text-color);
+  line-height: 1.6;
+  background-color: #fff;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.container {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+/* --- HEADER & NAVIGATION --- */
+.site-header {
+  background-color: var(--primary-color);
+  color: #fff;
+  padding: 0.75rem 0;
+}
+
+.site-header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  height: 55px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 1.25rem;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: var(--secondary-color);
+}
+
+/* --- HERO SECTION --- */
+.hero {
+  text-align: center;
+  background: linear-gradient(rgba(0, 100, 0, 0.8), rgba(0, 100, 0, 0.8)), 
+              url('../assets/school-bg.jpg') center/cover no-repeat;
+  color: #fff;
+  padding: 4rem 1rem;
+  border-bottom: 4px solid var(--secondary-color);
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.btn {
+  display: inline-block;
+  background-color: var(--secondary-color);
+  color: var(--primary-color);
+  padding: 0.7rem 1.3rem;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #f0c000;
+}
+
+/* --- SECTION STYLES --- */
+section {
+  padding: 3rem 0;
+}
+
+section h2 {
+  text-align: center;
+  font-size: 2rem;
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+}
+
+section p {
+  text-align: center;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+/* --- ANNOUNCEMENTS --- */
+#annList {
+  margin-top: 1.5rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+#annList article {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 1rem;
+  background-color: var(--bg-light);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+#annList h3 {
+  color: var(--primary-color);
+  margin-bottom: 0.5rem;
+}
+
+/* --- CONTACT FORM --- */
+form {
+  max-width: 600px;
+  margin: 1rem auto;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 0.7rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+form button {
+  width: 100%;
+  background-color: var(--primary-color);
+  color: #fff;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+form button:hover {
+  background-color: #004d00;
+}
+
+/* --- FOOTER --- */
+.site-footer {
+  background-color: var(--primary-color);
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+  margin-top: 3rem;
+}
+
+/* --- RESPONSIVE DESIGN --- */
+@media (max-width: 768px) {
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  nav a {
+    margin: 0.5rem;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+}
